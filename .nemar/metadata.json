@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit",
+  "description": "Raw, deidentified 128-channel EEG recorded from 17 children with Fragile X Syndrome and 31 age- and sex-matched typically developing controls. Participants were exposed to streams of repeating trisyllabic nonsense words in a statistical learning task, which was used to measure neural entrainment to word-level speech patterns. The dataset supports investigation of statistical learning deficits in Fragile X Syndrome.",
+  "methods_description": "EEG was recorded with a 128-channel HydroCel Geodesic Sensor Net (Electrical Geodesics Inc.) at 1000 Hz during a structured statistical learning task with repeating trisyllabic nonsense words. Original EEGLAB .set files were converted to BrainVision format in BIDS.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Pedapati, Ernest": {
       "orcid": "0000-0002-7954-5104",
@@ -19,54 +24,6 @@
       ]
     }
   },
-  "related_identifiers": [
-    {
-      "identifier": "10.5281/zenodo.18746668",
-      "identifier_type": "DOI",
-      "relation_type": "IsDerivedFrom"
-    },
-    {
-      "identifier": "10.1002/aur.70312",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1101/2025.10.09.681399",
-      "identifier_type": "DOI",
-      "relation_type": "References"
-    },
-    {
-      "identifier": "https://github.com/nemarDatasets/nm001185",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataset/nm001185",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    }
-  ],
-  "title": "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
-  ],
-  "resource_type_specific": "EEG Dataset",
-  "sizes": [
-    "17.34 GB (97 files)"
-  ],
-  "formats": [
-    ".eeg",
-    ".json",
-    ".tsv",
-    ".vhdr",
-    ".vmrk",
-    ".yml"
-  ],
-  "description": "Raw, deidentified 128-channel EEG recorded from 17 children with Fragile X Syndrome and 31 age- and sex-matched typically developing controls during a statistical learning task. Participants listened to repeating trisyllabic nonsense words so that neural entrainment to word-level speech patterns could be measured. The dataset supports investigation of statistical learning deficits in Fragile X Syndrome.",
-  "methods_description": "EEG was recorded with a 128-channel HydroCel Geodesic Sensor Net (Electrical Geodesics Inc.) at 1000 Hz during an auditory statistical learning task with repeating trisyllabic nonsense words. Original EEGLAB .set files were converted to BrainVision format for BIDS.",
   "keywords": [
     {
       "term": "EEG"
@@ -87,10 +44,50 @@
     },
     {
       "term": "children"
-    },
-    {
-      "term": "neurodevelopmental disorder"
     }
   ],
-  "source_hash": "8f25759c01022034a04e8cf68e01202bdff99c618292b400717a73f4dfa6da1a"
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18746668",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1002/aur.70312",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1101/2025.10.09.681399",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001185",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001185",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "sizes": [
+    "17.34 GB (97 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "source_hash": "2dfbd01fc9be5ebc9d008768e17d29bf64f510472a3503c5ccd54ebe4b858452"
 }
