@@ -1,0 +1,6 @@
+# Upstream source manifest (`10.5281/zenodo.18746668`)
+
+Source deposit: Ernest Pedapati and Laura Batterink, "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome", Zenodo, https://doi.org/10.5281/zenodo.18746668 (`CC-BY-4.0`).
+
+- Converted: all `48` raw 128-channel EGI EEGLAB `.set` recordings inside `statistical_learning_set_files.zip` (`16.69 GB`) into IEEE float32 BrainVision (`.vhdr/.vmrk/.eeg`) under `task-statisticallearning`.
+- Omitted: `statistical_learning_group_and_iq.csv` (`5,215 B`) and `statistical_learning_analysis_scripts.zip` (`23,158 B`).

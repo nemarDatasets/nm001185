@@ -1,39 +1,32 @@
 # Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit. This deposit contains 48 participant(s); 48 EEG recording(s); task(s): slstructured. Source record: https://zenodo.org/doi/10.5281/zenodo.18746668.
-This dataset contains raw deidentified electroencephalography data from the study "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit". The data were collected from 17 children with Fragile X Syndrome (FXS) and 31 age and sex matched typically developing control subjects. EEG data was collected during a statistical learning task, where subjects were exposed to repeating trisyllabic nonsense words to measure neural entrainment. EEG data were recorded using 128-channel EEG system (HydroCel Geodesic Sensor Net, Electrical Geodesics Inc.) at a sampling rate of 1000 Hz. EEG files are provided in EEGLAB .set format. A .csv file containing diagnostic group, sex, and IQ scores for each subject is provided.
+Raw continuous 128-channel scalp EEG recordings (`DatasetType: "raw"`, `1000.0 Hz`, converted from EEGLAB `.set` to IEEE float32 BrainVision `.vhdr/.vmrk/.eeg`) from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls; `task-statisticallearning`) listening to a continuous trisyllabic nonsense-word statistical learning stream while watching a silent video at Cincinnati Children's Hospital:
 
-This BIDS dataset contains 48 recordings (48 EEGLAB) from 48 subject labels, 10.1 h of data in total (measured from the file headers).
+- Upstream Zenodo release: Ernest Pedapati and Laura Batterink, https://doi.org/10.5281/zenodo.18746668 (`CC-BY-4.0`)
+- Companion article: Pedapati et al. (2026), *Autism Research*, https://doi.org/10.1002/aur.70312
 
+Total duration across all 48 recordings is `10.10 hours` measured directly from the BrainVision headers.
 
-## Citation and contact
+## Task label key and event markers
 
-Pedapati, Ernest, Batterink, Laura. "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit". https://zenodo.org/doi/10.5281/zenodo.18746668. This deposit is a signal-identical BIDS conversion of that release.
+- `task-statisticallearning`: Continuous auditory statistical learning speech stream (Batterink & Paller, 2019; Pedapati et al., 2026; upstream filenames `*_SL_structured.set` mapped to `sub-<ID>_task-statisticallearning_eeg.*`).
+- During `pybv` BrainVision export, EGI NetStation digital input (`DIN*`) markers were prefixed with `'Comment/'` (`139,680` markers total). Because per-code `DIN*` assignments are not tabulated in the paper, those levels are marked `'not documented upstream'` in root `events.json` (`value` holds the sequential MNE event ID).
 
-## Source
-Upstream record: Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit, https://doi.org/10.5281/zenodo.18746668 (CC-BY-4.0), retrieved 2026-12-05.
-Associated publication: https://doi.org/10.1002/aur.70312
-Participant count: the upstream record text mentions 17 participants (counts as the authors wrote them, possibly per group, experiment or analysis), while the upstream file and folder names carry 48 distinct subject labels. The labels are used as-is; no mapping of labels to participants was added or inferred.
+## Participant count and omitted files (`sourcedata/README`)
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+Participant count: All 48 participants in Zenodo 18746668 and Pedapati et al. (2026) (17 children with Fragile X Syndrome + 31 typically developing controls) are represented one-to-one across the 48 sub-* directories. Companion files `statistical_learning_group_and_iq.csv` (`5.2 KB`) and `statistical_learning_analysis_scripts.zip` (`23.2 KB`) are omitted from the BIDS tree.
 
-- The source recordings were EEGLAB `.set` files (48 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 139680 event markers inside the recorded samples were preserved.
+## Acquisition and BIDS conversion
 
-## What was left out
-Everything that is not a raw recording is not part of this deposit. See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+EEG was recorded at `1000.0 Hz` (`60 Hz` US mains, online reference `Cz`) on an `EGI NetAmp 400` amplifier with a 128-channel `HydroCel Geodesic Sensor Net` (`low_cutoff` and `high_cutoff` `'n/a'` as hardware passband bounds are not specified in the paper).
 
-## Conversion
+## Quality-control derivatives
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars without altering the underlying signal values. Sidecar sampling frequency: 1000.0 Hz.
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-## Licence and ethics status (2026-12-05)
+## Licence and ethics approvals
 
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
-## At a glance
-
-- 48 participant(s); 48 EEG recording(s); task(s): slstructured; device (sidecar): Brain Products; sampling 1000.0 Hz (conversion is signal-identical; details in Conversion above).
+- Licence: `CC-BY-4.0` (matching Zenodo `10.5281/zenodo.18746668`).
+- Ethics approval (from Pedapati et al., 2026, https://doi.org/10.1002/aur.70312, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "All procedures were approved by the Cincinnati Children's Hospital Institutional Review Board (IRB #2015–8425). Written informed consent was obtained from parents or legal guardians, and children provided age‐appropriate assent when possible."

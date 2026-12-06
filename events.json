@@ -1,0 +1,43 @@
+{
+  "onset": {
+    "Description": "Event onset relative to start of recording",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "EGI NetStation digital input marker exported from EEGLAB .set with 'Comment/' prefix added by pybv",
+    "Levels": {
+      "Comment/D200": "not documented upstream",
+      "Comment/D254": "not documented upstream",
+      "Comment/D255": "not documented upstream",
+      "Comment/DI10": "not documented upstream",
+      "Comment/DI11": "not documented upstream",
+      "Comment/DI12": "not documented upstream",
+      "Comment/DI64": "not documented upstream",
+      "Comment/DIN1": "not documented upstream",
+      "Comment/DIN2": "not documented upstream",
+      "Comment/DIN3": "not documented upstream",
+      "Comment/DIN4": "not documented upstream",
+      "Comment/DIN5": "not documented upstream",
+      "Comment/DIN6": "not documented upstream",
+      "Comment/DIN7": "not documented upstream",
+      "Comment/DIN8": "not documented upstream",
+      "Comment/DIN9": "not documented upstream",
+      "Comment/IBEG": "not documented upstream",
+      "Comment/IEND": "not documented upstream",
+      "Comment/VBeg": "EGI NetStation recording start marker",
+      "Comment/VEnd": "not documented upstream",
+      "Comment/boundary": "not documented upstream",
+      "Comment/net": "not documented upstream"
+    }
+  },
+  "value": {
+    "Description": "Sequential integer event ID assigned during BIDS conversion"
+  },
+  "sample": {
+    "Description": "Zero-based sample index at 1000.0 Hz"
+  }
+}
