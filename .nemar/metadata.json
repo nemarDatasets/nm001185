@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit",
-  "description": "Raw, deidentified 128-channel EEG recorded from 17 children with Fragile X Syndrome and 31 age- and sex-matched typically developing controls. Participants were exposed to streams of repeating trisyllabic nonsense words in a statistical learning task, which was used to measure neural entrainment to word-level speech patterns. The dataset supports investigation of statistical learning deficits in Fragile X Syndrome.",
-  "methods_description": "EEG was recorded with a 128-channel HydroCel Geodesic Sensor Net (Electrical Geodesics Inc.) at 1000 Hz during a structured statistical learning task with repeating trisyllabic nonsense words. Original EEGLAB .set files were converted to BrainVision format in BIDS.",
+  "description": "Raw 128-channel scalp EEG recordings from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls) who listened to a continuous trisyllabic nonsense-word speech stream while watching a silent video. The dataset supports investigation of neural entrainment to word-level speech patterns and statistical learning deficits in Fragile X Syndrome. Data are provided in BIDS format with BrainVision files.",
+  "methods_description": "EEG was recorded at 1000 Hz with an EGI NetAmp 400 amplifier and a 128-channel HydroCel Geodesic Sensor Net, online reference Cz. Participants listened to a continuous auditory statistical learning stream of trisyllabic nonsense words while watching a silent video. Recordings were converted from EEGLAB .set to BrainVision format using pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,6 +16,22 @@
       ]
     },
     "Batterink, Laura": {
+      "orcid": "0000-0002-6879-4666",
+      "affiliations": [
+        {
+          "name": "Western University"
+        }
+      ]
+    },
+    "Ernest Pedapati": {
+      "orcid": "0000-0002-7954-5104",
+      "affiliations": [
+        {
+          "name": "Cincinnati Children's Hospital Medical Center"
+        }
+      ]
+    },
+    "Laura Batterink": {
       "orcid": "0000-0002-6879-4666",
       "affiliations": [
         {
@@ -43,7 +59,15 @@
       "term": "speech segmentation"
     },
     {
-      "term": "children"
+      "term": "auditory processing"
+    },
+    {
+      "term": "neurodevelopmental disorder"
+    },
+    {
+      "term": "intellectual disability",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008607"
     }
   ],
   "related_identifiers": [
@@ -79,15 +103,17 @@
     "eeg"
   ],
   "sizes": [
-    "17.34 GB (97 files)"
+    "17.34 GB (145 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "2dfbd01fc9be5ebc9d008768e17d29bf64f510472a3503c5ccd54ebe4b858452"
+  "source_hash": "0a45583a86167c491e8fd2efcd7d973b839a070e6949072753c3205330cccfd0"
 }
