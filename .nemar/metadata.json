@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit",
-  "description": "Raw 128-channel scalp EEG recordings from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls) who listened to a continuous trisyllabic nonsense-word speech stream while watching a silent video. The dataset supports investigation of neural entrainment to word-level speech patterns and statistical learning deficits in Fragile X Syndrome. Data are provided in BIDS format with BrainVision files.",
-  "methods_description": "EEG was recorded at 1000 Hz with an EGI NetAmp 400 amplifier and a 128-channel HydroCel Geodesic Sensor Net, online reference Cz. Participants listened to a continuous auditory statistical learning stream of trisyllabic nonsense words while watching a silent video. Recordings were converted from EEGLAB .set to BrainVision format using pybv.",
+  "description": "Raw 128-channel EEG recordings from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls) who listened to a continuous trisyllabic nonsense-word stream while watching a silent video. The dataset supports investigation of neural entrainment to word-level speech patterns and statistical learning deficits in Fragile X Syndrome. Data were collected at Cincinnati Children's Hospital and converted to BIDS in BrainVision format.",
+  "methods_description": "EEG was recorded at 1000 Hz with an EGI NetAmp 400 amplifier and a 128-channel HydroCel Geodesic Sensor Net, with Cz as the online reference. Participants listened to a continuous auditory statistical learning stream of trisyllabic nonsense words while watching a silent video. Recordings were converted from EEGLAB .set files to BrainVision format with pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -46,8 +46,7 @@
     },
     {
       "term": "Fragile X Syndrome",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005600"
+      "subject_scheme": "MeSH"
     },
     {
       "term": "statistical learning"
@@ -65,9 +64,7 @@
       "term": "neurodevelopmental disorder"
     },
     {
-      "term": "intellectual disability",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008607"
+      "term": "children"
     }
   ],
   "related_identifiers": [
@@ -115,5 +112,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "0a45583a86167c491e8fd2efcd7d973b839a070e6949072753c3205330cccfd0"
+  "source_hash": "d1e8e2ffd48b856ee9fdc8384c51f3267beb1c85321213503aec3b8d905d2be5"
 }
