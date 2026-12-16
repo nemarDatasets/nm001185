@@ -1,3 +1,6 @@
+1.0.4 2026-12-15
+  - Bumped version and updated CHANGES date to 2026-12-15.
+
 1.0.3 2026-12-06
   - Relabel task-slstructured to protocol label task-statisticallearning, align Authors to Zenodo DataCite creators ['Ernest Pedapati', 'Laura Batterink'], clear Nyquist cutoff leaks, set EGI NetAmp 400 / Cz metadata, replace per-recording *_events.json with truthful root events.json, add sourcedata/README, verbatim CCHMC IRB #2015-8425 EthicsApprovals, and 4-file derivatives/neuralreport QC.
 
