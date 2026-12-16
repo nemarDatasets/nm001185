@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "Aberrant Neural Entrainment to Word-Level Speech Patterns in Fragile X Syndrome: Evidence for a Statistical Learning Deficit",
-  "description": "Raw 128-channel scalp EEG recordings from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls) who listened to a continuous trisyllabic nonsense-word speech stream while watching a silent video. The dataset supports investigation of neural entrainment to word-level speech patterns and statistical learning deficits in Fragile X Syndrome. Data were collected at Cincinnati Children's Hospital and converted to BIDS with BrainVision format files.",
-  "methods_description": "EEG was recorded at 1000 Hz using an EGI NetAmp 400 amplifier with a 128-channel HydroCel Geodesic Sensor Net, with Cz as the online reference. Participants listened to a continuous auditory statistical learning stream of trisyllabic nonsense words while watching a silent video. Files were converted from EEGLAB .set to BrainVision format using pybv.",
+  "description": "Raw 128-channel scalp EEG recordings from 48 participants (17 children with Fragile X Syndrome and 31 typically developing controls) who listened to a continuous stream of trisyllabic nonsense words while watching a silent video. The dataset supports investigation of neural entrainment to word-level speech patterns and statistical learning deficits in Fragile X Syndrome. Data were converted to BIDS with BrainVision format files.",
+  "methods_description": "EEG was recorded at 1000 Hz with an EGI NetAmp 400 amplifier and a 128-channel HydroCel Geodesic Sensor Net (online reference Cz). Participants listened to a continuous auditory statistical learning speech stream while watching a silent video. Recordings were converted from EEGLAB .set to BrainVision format using pybv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -42,11 +42,14 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "Fragile X Syndrome",
-      "subject_scheme": "MeSH"
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005600"
     },
     {
       "term": "statistical learning"
@@ -58,13 +61,7 @@
       "term": "speech segmentation"
     },
     {
-      "term": "auditory processing"
-    },
-    {
-      "term": "autism"
-    },
-    {
-      "term": "neurodevelopmental disorders"
+      "term": "children"
     }
   ],
   "related_identifiers": [
@@ -81,7 +78,7 @@
     {
       "identifier": "10.1101/2025.10.09.681399",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001185",
@@ -112,5 +109,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "e6e794235f88e10a809641d347ee40e134d9101cddee2f7f76f53973adb1d34e"
+  "source_hash": "06ba0af1bf9e0dcbfb9023465bfab95071ac2aabebba67663e967e5dba893770"
 }
